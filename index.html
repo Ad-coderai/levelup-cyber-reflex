@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyber Reflex Arcade</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="cabinet">
+    <header>
+      <h1>CYBER REFLEX</h1>
+      <p class="subtitle">Hit the glowing nodes before they vanish!</p>
+    </header>
+
+    <div class="hud">
+      <div class="stat"><span>SCORE</span><strong id="score">0</strong></div>
+      <div class="stat"><span>COMBO</span><strong id="combo">x1</strong></div>
+      <div class="stat"><span>TIME</span><strong id="timer">30s</strong></div>
+      <div class="stat"><span>BEST</span><strong id="best">0</strong></div>
+    </div>
+
+    <div id="grid" class="grid">
+      <button class="cell" data-index="0"></button>
+      <button class="cell" data-index="1"></button>
+      <button class="cell" data-index="2"></button>
+      <button class="cell" data-index="3"></button>
+      <button class="cell" data-index="4"></button>
+      <button class="cell" data-index="5"></button>
+      <button class="cell" data-index="6"></button>
+      <button class="cell" data-index="7"></button>
+      <button class="cell" data-index="8"></button>
+    </div>
+
+    <p id="status" class="status">Cyan = +10 pts | Gold = +30 pts | Red = Trap (-15 pts)</p>
+    <button id="startBtn" class="start-btn">START GAME</button>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
